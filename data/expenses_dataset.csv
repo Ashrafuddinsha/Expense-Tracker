@@ -1,0 +1,41 @@
+description,category
+Swiggy food order,Food
+Restaurant dinner,Food
+Grocery shopping,Food
+Pizza delivery,Food
+Breakfast at hotel,Food
+Lunch at restaurant,Food
+Bus ticket,Travel
+Train ticket,Travel
+Petrol filling,Travel
+Auto fare,Travel
+Cab booking,Travel
+Bike taxi ride,Travel
+Bought new clothes,Shopping
+Online shopping,Shopping
+Bought shoes,Shopping
+Mobile accessories,Shopping
+Shopping mall purchase,Shopping
+Bought a new bag,Shopping
+College textbooks,Education
+Notebook purchase,Education
+Course fee,Education
+Online programming course,Education
+Exam fee,Education
+Stationery purchase,Education
+Electricity bill,Bills
+Internet bill,Bills
+Mobile recharge,Bills
+Water bill,Bills
+Gas bill,Bills
+House rent,Bills
+Movie ticket,Entertainment
+Concert ticket,Entertainment
+Video game purchase,Entertainment
+Cinema snacks,Entertainment
+Amusement park ticket,Entertainment
+OTT subscription,Entertainment
+Doctor consultation,Healthcare
+Medical store purchase,Healthcare
+Hospital bill,Healthcare
+Bought medicines,Healthcare
